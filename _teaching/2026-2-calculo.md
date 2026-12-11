@@ -60,12 +60,12 @@ que está disponível em versão preliminar para [Download Aqui](https://reposit
 
  <div class="btn--light-outline">
   $\int (2x+1)e^x\; dx$ com $u = (2x+1) \Rightarrow du = 2dx$ e $dv = e^x\; dx \Rightarrow v = e^x$. Daí
-  \[ \int u\;dv = uv - \int v\;du = (2x+1)e^x - \int e^x2dx = (2x+1)e^x - 2e^x +C =  (2x-1)e^x +C \]
+  \[ \int u\;dv = uv - \int v\;du = (2x+1)e^x - \int e^x2dx = (2x+1)e^x - 2e^x +C  \]
  </div> <br>
 
  <div class="btn--light-outline">
-\item  $\int \ln t\; dt$  com $u = \ln t \Rightarrow du = 1/t\;dt$ e $dv = dt \Rightarrow v = t$. Daí
-  \[ \int u\;dv = uv - \int v\;du = t \ln t - \int t \cdot 1/t dt =  t \ln t - \int 1 dt =  t \ln t - t  +C \]
+  $\int \ln t\; dt$  com $u = \ln t \Rightarrow du = 1/t\;dt$ e $dv = dt \Rightarrow v = t$. Daí
+  \[ \int u\;dv = uv - \int v\;du = t \ln t - \int t \cdot 1/t\; dt =  t \ln t - \int 1 \;dt =  t \ln t - t  +C \]
  </div> <br>
   
  </div> <br>
