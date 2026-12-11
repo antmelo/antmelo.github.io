@@ -67,8 +67,6 @@ que está disponível em versão preliminar para [Download Aqui](https://reposit
   $\int \ln t\; dt$  com $u = \ln t \Rightarrow du = 1/t\;dt$ e $dv = dt \Rightarrow v = t$. Daí
   \[ \int u\;dv = uv - \int v\;du = t \ln t - \int t \cdot 1/t\; dt =  t \ln t - \int 1 \;dt =  t \ln t - t  +C \]
  </div> <br>
-  
- </div> <br>
 
  ## Respostas rápidas da última atividade em sala ATUALIZADO!
 
