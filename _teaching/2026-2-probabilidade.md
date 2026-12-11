@@ -47,7 +47,7 @@ que está disponível para [Download Aqui](https://antmelo.github.io/files/prob.
 | 34, 42   |  todos    |   02/09   | Fazer e preparar para apresentação em sala na aula seguinte.   |
 | 48, 56   |  todos    |   13/10   | Fazer e treinar para a revisão em sala no dia 23/10.   |
 | 73  |   todos  |   23/10   | Terminar os exercícios da página 56 e trabalhar as VA's contínuas em especial, quanto a Distribuição Normal e uso da Tabela da Normal Padrão.   |
-|  [Teste de Hipóteses](https://antmelo.github.io/files/prob.pdf){: .btn}  |    |   10/12   | Bônus: soluções do simulado de Teste de Hipóteses do semestre passado para auxilar na revisão.  |
+|  [Teste de Hipóteses](https://antmelo.github.io/files/ZUEGstatP2Sres.pdf){: .btn}  |    |   10/12   | Bônus: soluções do simulado de Teste de Hipóteses do semestre passado para auxilar na revisão.  |
 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/l0Aqp5lJbqE?si=I_c0f5gGPSmH7qMB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> 
