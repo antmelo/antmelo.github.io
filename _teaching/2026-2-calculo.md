@@ -54,11 +54,25 @@ que está disponível em versão preliminar para [Download Aqui](https://reposit
 | 4.2.5  |  todos | todos  | 6/11   | Revisar com integrais indefinidas e treinar para revisão em sala na dia 13/11.  |
 | [LISTA](https://antmelo.github.io/files/ZZS-CAL1-QS.pdf){: .btn}  |   |   | 11/11   |  Bônus: lista com todo o conteúdo da segunda avaliação bimestral com respostas.  |
 | 5.1.1  |  todos | todos  | 19/11   | Revisar com integrais definidas e treinar para revisão em sala na dia 27/11.  |
+| [Área e volume](https://antmelo.github.io/files/ZZSVCal-ListaSIM.pdf){: .btn}  |   |   | 10/12   |  NOVO: respostas comentadas do último simulado em sala. As respostas do anterior estão abaixo.  |
 
-
-## Respostas rápidas da última atividade em sala ATUALIZADO!
+## Respostas rápidas da atividade de integração por partes!
 
  <div class="btn--light-outline">
+  $\int (2x+1)e^x\; dx$ com $u = (2x+1) \Rightarrow du = 2dx$ e $dv = e^x\; dx \Rightarrow v = e^x$. Daí
+  \[ \int u\;dv = uv - \int v\;du = (2x+1)e^x - \int e^x2dx = (2x+1)e^x - 2e^x +C =  (2x-1)e^x +C \]
+ </div> <br>
+
+ <div class="btn--light-outline">
+\item  $\int \ln t\; dt$  com $u = \ln t \Rightarrow du = 1/t\;dt$ e $dv = dt \Rightarrow v = t$. Daí
+  \[ \int u\;dv = uv - \int v\;du = t \ln t - \int t \cdot 1/t dt =  t \ln t - \int 1 dt =  t \ln t - t  +C \]
+ </div> <br>
+  
+ </div> <br>
+
+ ## Respostas rápidas da última atividade em sala ATUALIZADO!
+
+  <div class="btn--light-outline">
  $\int \left(\sqrt{x}+ \frac{3}{\sqrt{x}}\right)\; dx$  <br> <br>
  
  Como $\int \sqrt{x} \; dx = \frac{2x^\frac{3}{2}}{3} +C$, se você lembra como chegamos nesse resultado, a outra parte segue a mesma ideia: $\sqrt{x} = x^\frac{1}{2} \Rightarrow \frac{1}{\sqrt{x}} = x^{-\frac{1}{2}}$ e daí, integrando pela Regra da Potência, temos $\int x^{-\frac{1}{2}} \; dx = 2x^\frac{1}{2} + C = 2\sqrt{x} +C$.
